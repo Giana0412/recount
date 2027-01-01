@@ -1,0 +1,42 @@
+{
+  "name": "recount",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "eval:build": "sh scripts/build-eval-pdfs.sh",
+    "eval:gold": "tsx evals/score.ts gold"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^1.4.2",
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@aws-sdk/client-dynamodb": "^3.1200.0",
+    "aws-amplify": "^6.22.3",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.25.1",
+    "@aws-amplify/backend-cli": "^1.10.1",
+    "@types/aws-lambda": "^8.10.166",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "aws-cdk": "^2.1153.0",
+    "aws-cdk-lib": "^2.280.1",
+    "constructs": "^10.8.1",
+    "esbuild": "^0.28.2",
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.18",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

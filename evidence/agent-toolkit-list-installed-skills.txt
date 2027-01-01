@@ -1,0 +1,11 @@
+# captured 2027-01-01T17:24Z, aws-cli aws-cli/2.35.21
+{
+    "skills": [
+        {
+            "agent": "Claude Code",
+            "name": "aws-amplify",
+            "path": "~/.claude/skills/aws-amplify/SKILL.md"
+        }
+    ]
+}
+

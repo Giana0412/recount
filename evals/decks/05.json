@@ -1,0 +1,86 @@
+{
+  "id": "05",
+  "title": "Lantern Books",
+  "lang": "en",
+  "pages": [
+    {
+      "page": 1,
+      "lines": [
+        "Lantern Books — FY2026 review",
+        "Revenue US$42.4bn, up 24.1% from US$34.2bn last year",
+        "30 locations, averaging US$1.41bn each"
+      ]
+    },
+    {
+      "page": 2,
+      "lines": [
+        "Revenue by segment",
+        "Hong Kong US$25.3bn",
+        "Mainland US$10.5bn",
+        "Overseas US$6.7bn",
+        "Total US$42.4bn",
+        "Mainland is 34.2% of revenue"
+      ]
+    },
+    {
+      "page": 3,
+      "lines": [
+        "Outlook",
+        "Building on FY2026 revenue of US$42.4bn, we plan further openings"
+      ]
+    }
+  ],
+  "gold": [
+    {
+      "kind": "growth",
+      "result": "p1-n2",
+      "operands": [
+        "p1-n1",
+        "p1-n3"
+      ],
+      "expect": "ok",
+      "why": "headline growth"
+    },
+    {
+      "kind": "ratio",
+      "result": "p1-n5",
+      "operands": [
+        "p1-n1",
+        "p1-n4"
+      ],
+      "expect": "ok",
+      "why": "revenue per location"
+    },
+    {
+      "kind": "sum",
+      "result": "p2-n4",
+      "operands": [
+        "p2-n1",
+        "p2-n2",
+        "p2-n3"
+      ],
+      "expect": "ok",
+      "why": "segment total"
+    },
+    {
+      "kind": "share",
+      "result": "p2-n5",
+      "operands": [
+        "p2-n2",
+        "p2-n4"
+      ],
+      "expect": "mismatch",
+      "why": "segment share"
+    },
+    {
+      "kind": "same",
+      "result": "p1-n1",
+      "operands": [
+        "p2-n4",
+        "p3-n1"
+      ],
+      "expect": "ok",
+      "why": "revenue repeated"
+    }
+  ]
+}

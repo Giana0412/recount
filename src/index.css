@@ -1,0 +1,8 @@
+:root {
+  --ink: #1d1d1b; --muted: #6b6a66; --line: #e4e1da; --paper: #fbfaf7;
+  --ok: #2f6b4f; --bad: #a3392b; --warn: #8a5a00;
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, "Apple SD Gothic Neo", serif;
+  color: var(--ink); background: var(--paper); line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
